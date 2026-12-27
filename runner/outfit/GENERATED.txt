@@ -1,0 +1,7 @@
+*.glb <- art/runner/outfit/build.py
+outfit.json <- art/runner/outfit/build.py
+jacket_*.ktx2 <- art/runner/outfit/jacket_maps.py
+hair_*.ktx2 <- art/runner/outfit/hair_maps.py
+gear_*.ktx2 <- art/runner/outfit/gear_maps.py
+tights_*.ktx2 <- art/runner/outfit/tights.py
+tread.ktx2 <- art/runner/outfit/gear_maps.py

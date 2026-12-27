@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="description" content="SPILLWAY. The sacred lake has broken loose inside the temple. Outrun it.">
+<meta name="robots" content="noindex">
+<title>SPILLWAY</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="./ui/ysabeau-office.woff2" as="font" type="font/woff2" crossorigin>
+<script>if (/[?&]harness/.test(location.search) || (navigator.webdriver && !/[?&]fade/.test(location.search))) document.documentElement.className = 'tool';</script>
+<style>html,body{color:#e8e6df;overscroll-behavior:none;background:#15191b;height:100%;margin:0;font:16px/1.4 system-ui,sans-serif;overflow:hidden}#view{touch-action:none;outline:none;width:100%;height:100%;display:block;position:fixed;inset:0}#ui{pointer-events:none;position:fixed;inset:0}@font-face{font-family:Ysabeau Office;src:url(ui/ysabeau-office.woff2)format("woff2");font-weight:1 1000;font-display:swap}#boot{--ink:#f4efe3;--edge:clamp(18px,2.6vw,52px);--left:max(var(--edge),env(safe-area-inset-left));--right:max(var(--edge),env(safe-area-inset-right));--bottom:max(var(--edge),env(safe-area-inset-bottom));color:var(--ink);font-feature-settings:"tnum","kern";-webkit-user-select:none;user-select:none;background:#0d1315;font:500 clamp(16px,.55vw + 10px,24px)/1.35 Ysabeau Office,Optima,Candara,sans-serif;position:fixed;inset:0;overflow:hidden}#boot[hidden]{opacity:0;visibility:hidden;pointer-events:none;transition:opacity 1.1s cubic-bezier(.4,0,.3,1),visibility 0s 1.1s;display:block}#boot[hidden] .words{opacity:0;transition:opacity .12s}.tool #boot[hidden]{transition:none}#boot img{object-fit:cover;filter:brightness(.4)saturate(.85);width:100%;height:100%;animation:1.2s ease-out both boot-in;position:absolute;inset:0}@keyframes boot-in{0%{opacity:0}to{opacity:1}}#boot .name{left:0;bottom:calc(var(--bottom) + 5.2em);padding:0 .4em 0 var(--left);position:absolute}#boot h1{line-height:.72;font:inherit;margin:0;font-weight:640;position:relative}#boot h1 span{letter-spacing:.012em;white-space:nowrap;font-size:min(11.6vw,38vh);line-height:.74;display:block}#boot h1 .dry{clip-path:inset(-10% 0 42.5%)}#boot h1 .wet{clip-path:inset(59.5% 0 -10%);opacity:.62;transform-origin:50% 58.5%;position:absolute;inset:0;transform:translate(.02em)skew(-1deg)scaleY(.975)}#boot h1 i{left:calc(-1*var(--left));background:var(--ink);height:max(2px,.16em);position:absolute;top:58%;right:-.4em}#boot .name>h1{opacity:.24}#boot [data-bar]{width:0;transition:width .35s linear;position:absolute;top:-2em;bottom:-2em;left:0;overflow:hidden}#boot [data-bar] h1{left:var(--left);position:absolute;top:2em}#boot .words{left:var(--left);right:var(--right);bottom:calc(var(--bottom) + 1.35em);position:absolute}#boot [data-status]{font-size:1.45em;font-weight:620;line-height:1.1}#boot [data-detail]{white-space:pre-wrap;max-width:70ch;max-height:50vh;overflow:auto}#boot [data-detail]:not(:empty){margin-top:.6em}#boot.failed{-webkit-user-select:text;user-select:text}#boot.failed .name{display:none}#boot.failed img{filter:brightness(.2)}@media (aspect-ratio<=1){#boot .name{bottom:calc(var(--bottom) + 7.6em)}#boot h1 span{font-size:19vw}#boot .words{bottom:calc(var(--bottom) + 4.6em)}}@media (height<=480px){#boot .name{bottom:calc(var(--bottom) + 4.4em)}}#faults{color:#fff;pointer-events:none;font:12px/1.5 ui-monospace,monospace;position:fixed;bottom:8px;left:8px}#faults div{background:#8e1f16;max-width:90vw;margin-top:2px;padding:2px 8px}</style>
+  <script type="module" crossorigin src="./assets/index-BmHOcU29.js"></script>
+</head>
+<body>
+<canvas id="view" tabindex="0"></canvas>
+<div id="ui"></div>
+<div id="boot">
+<picture><source media="(max-aspect-ratio:1/1)" srcset="ui/start-tall.jpg"><img src="./ui/start.jpg" alt=""></picture>
+<div class="name"><h1><span class="dry">SPILLWAY</span><span class="wet" aria-hidden="true">SPILLWAY</span><i></i></h1><div data-bar aria-hidden="true"><h1><span class="dry">SPILLWAY</span><span class="wet" aria-hidden="true">SPILLWAY</span><i></i></h1></div></div>
+<div class="words"><div data-status role="status">Loading</div><div data-detail></div></div>
+</div>
+<noscript><style>#boot{display:none}</style><p style="position:fixed;inset:0;margin:0;display:grid;place-content:center;padding:24px">SPILLWAY needs JavaScript. Please switch it on for this page and reload.</p></noscript>
+<script>
+// What the game itself cannot say, because it never gets to run.
+(function () {
+  function say(text) {
+    var box = document.getElementById('boot');
+    if (box.hidden || box.className) return;
+    box.className = 'failed';
+    box.querySelector('[data-status]').textContent = 'SPILLWAY could not start';
+    box.querySelector('[data-detail]').textContent = text;
+  }
+  if (location.protocol === 'file:') say('A browser may not start the game straight from a file. Double-click play.cmd in the folder of the project, or put this folder on any web host.');
+  if (!('noModule' in document.createElement('script'))) say('This browser is too old. Open the game in a current Chrome, Edge, Firefox or Safari.');
+  addEventListener('error', function (e) {
+    if (e.target && e.target.tagName === 'SCRIPT') say('A part of the game did not arrive: ' + e.target.src + '\nIf the address ends with the name of a folder, it needs a slash at the end.');
+    else if (e.error instanceof SyntaxError) say('This browser is too old. Open the game in a current Chrome, Edge, Firefox or Safari.');
+  }, true);
+})();
+</script>
+</body>
+</html>

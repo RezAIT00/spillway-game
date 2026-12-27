@@ -1,0 +1,12 @@
+broken.glb <- art/props/workplace/broken.py
+doors.glb <- art/props/doors/mesh.mjs
+gear.glb <- art/props/workplace/gear.py
+hall-doors.glb <- art/props/doors/hall.mjs
+hall_*.ktx2 <- art/props/doors/hall.py
+leaf_*.ktx2 <- art/props/doors/leaf.py
+shrine.glb <- art/props/shrine/shrine.py
+stains.ktx2 <- art/props/flame/stains.py
+tarp.* <- art/props/workplace/tarp.py
+tarp_c.ktx2 <- art/props/workplace/canvas.py
+wood_*.ktx2 <- art/props/workplace/wood.py
+workplace.* <- art/props/workplace/build.py

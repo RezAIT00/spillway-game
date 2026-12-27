@@ -1,0 +1,9 @@
+mara.glb <- art/runner/body/assemble.py
+skeleton.glb <- art/runner/body/export_skeleton.py
+skeleton.json <- art/runner/body/export_skeleton.py
+head_*.ktx2 <- art/runner/body/paint.py
+arms_*.ktx2 <- art/runner/body/paint_arms.py
+eye_*.ktx2 <- art/runner/body/paint_small.py
+mouth_*.ktx2 <- art/runner/body/paint_small.py
+teeth_*.ktx2 <- art/runner/body/paint_small.py
+head_wrinkles.ktx2 <- art/runner/body/paint_lines.py

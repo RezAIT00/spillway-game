@@ -1,0 +1,1 @@
+var e=(e,t,n)=>{let r=Math.min(1,Math.max(0,(e-t)/(n-t)));return r*r*(3-2*r)},t={swept:.12,ride:.65,over:1,lens:1.1,under:1.45},n=(n,r=.6)=>-.5+(r+.5)*Math.exp(-n/.1)-5.5*e(n,t.ride,t.under),r=t=>1.2*e(t,.03,.46)-.16*e(t,.36,.56)*(1-e(t,.56,.8))-.75*e(t,.75,1.5);export{n,r,t};

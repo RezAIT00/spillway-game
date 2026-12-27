@@ -1,0 +1,4 @@
+kit.glb <- art/architecture/kit/bake.mjs
+kit.fine.glb <- art/architecture/kit/bake.mjs
+kit.json <- art/architecture/kit/bake.mjs
+*.ktx2 <- art/architecture/kit/pictures.sh

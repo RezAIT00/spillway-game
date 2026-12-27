@@ -1,0 +1,7 @@
+collapse.bin <- art/fx/collapse.py
+topple.bin <- art/fx/topple.py
+sheet.png <- art/fx/spray.py
+spray.png <- art/fx/spray.py
+tread.png <- art/fx/tread.py
+burst.bin <- art/fx/collapse.py
+column.bin <- art/fx/column.py

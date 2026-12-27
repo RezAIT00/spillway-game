@@ -1,0 +1,1 @@
+start*.jpg <- src/ui/tools/start.mjs

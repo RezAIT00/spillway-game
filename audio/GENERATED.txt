@@ -1,0 +1,2 @@
+veyra.wav <- art/audio/bank.mjs
+veyra.json <- art/audio/bank.mjs

@@ -1,0 +1,17 @@
+grass.glb <- art/vegetation/grow/grass.mjs
+moss.glb <- art/vegetation/grow/moss.mjs
+fern.glb <- art/vegetation/grow/fern.mjs
+vine.glb <- art/vegetation/grow/vine.mjs
+oldtree.glb <- art/vegetation/grow/oldtree.mjs
+bark-*.ktx2 <- art/vegetation/grow/bark.mjs
+*.ktx2 <- art/vegetation/pack.mjs
+trees.json <- art/vegetation/pack.mjs
+*.4k.ktx2 <- art/vegetation/pack.mjs
+trees-outline.ktx2 <- art/vegetation/pack.mjs
+road.json <- art/vegetation/road.mjs (from A09's stones)
+cliffs.* <- art/vegetation/sites.mjs
+lush.glb <- art/vegetation/grow/lush.mjs
+gatetree.glb <- art/vegetation/grow/gatetree.mjs
+stumptree*.glb <- art/vegetation/grow/stumptree.mjs
+pool.glb <- art/vegetation/grow/pool.mjs
+steptree.glb <- art/vegetation/grow/steptree.mjs

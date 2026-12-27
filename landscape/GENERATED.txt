@@ -1,0 +1,14 @@
+wall*.glb <- art/landscape/build.sh
+mouth*.glb <- art/landscape/build.sh
+terrace*.glb <- art/landscape/build.sh
+needle*.glb <- art/landscape/build.sh
+dam*.glb <- art/landscape/build.sh
+far.glb, far.ktx2 <- art/landscape/far.py
+gate.glb <- art/landscape/temple.py
+heron.glb <- art/landscape/temple.py
+tower.glb <- art/landscape/temple.py
+slim.glb <- art/landscape/temple.py
+gallery.glb <- art/landscape/temple.py
+water.ktx2 <- art/landscape/water.py
+court.glb <- art/landscape/court.py, then art/landscape/court.mjs
+leaves.ktx2 <- art/landscape/leaves.py, 512 wide

@@ -1,0 +1,2531 @@
+{
+ "rigHash": "749a7e2c",
+ "fps": 60,
+ "clips": [
+  {
+   "name": "fall",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "caught",
+   "loop": false,
+   "duration": 2.0,
+   "speed": 0,
+   "strideLength": 0,
+   "contacts": [],
+   "source": "hand-built plan, run through a body model with her masses, then the feet nailed"
+  },
+  {
+   "name": "glanceLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "run",
+   "loop": false,
+   "duration": 2.675,
+   "speed": 8.5,
+   "strideLength": 4.5475,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.11667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.26667,
+     "end": 0.38333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.54167,
+     "end": 0.65833
+    },
+    {
+     "limb": "footRight",
+     "start": 0.80833,
+     "end": 0.925
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.06667,
+     "end": 1.175
+    },
+    {
+     "limb": "footRight",
+     "start": 1.34167,
+     "end": 1.45833
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.60833,
+     "end": 1.725
+    },
+    {
+     "limb": "footRight",
+     "start": 1.875,
+     "end": 1.99167
+    },
+    {
+     "limb": "footLeft",
+     "start": 2.14167,
+     "end": 2.26667
+    },
+    {
+     "limb": "footRight",
+     "start": 2.4,
+     "end": 2.525
+    }
+   ],
+   "source": "hand-built look on run85_b, same strides, solved again"
+  },
+  {
+   "name": "glanceRight",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "run",
+   "loop": false,
+   "duration": 2.675,
+   "speed": 8.5,
+   "strideLength": 4.5475,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.11667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.26667,
+     "end": 0.38333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.54167,
+     "end": 0.65833
+    },
+    {
+     "limb": "footRight",
+     "start": 0.80833,
+     "end": 0.925
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.06667,
+     "end": 1.175
+    },
+    {
+     "limb": "footRight",
+     "start": 1.34167,
+     "end": 1.45833
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.60833,
+     "end": 1.725
+    },
+    {
+     "limb": "footRight",
+     "start": 1.875,
+     "end": 1.99167
+    },
+    {
+     "limb": "footLeft",
+     "start": 2.14167,
+     "end": 2.26667
+    },
+    {
+     "limb": "footRight",
+     "start": 2.4,
+     "end": 2.525
+    }
+   ],
+   "source": "hand-built look on run85_b, same strides, solved again"
+  },
+  {
+   "name": "hitDownLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 2.35,
+   "speed": 9.57,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.0,
+     "end": 0.08333
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.238,
+     "end": 0.295
+    },
+    {
+     "limb": "handRight",
+     "start": 0.268,
+     "end": 0.313
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.448,
+     "end": 2.35
+    },
+    {
+     "limb": "handRight",
+     "start": 0.448,
+     "end": 0.492
+    },
+    {
+     "limb": "footRight",
+     "start": 0.54167,
+     "end": 2.35
+    }
+   ],
+   "source": "hand-built fall over a real low stone that ends the run, on the re-acted run, solved with hands, knee and foot on stone and ground",
+   "touch": 0.15,
+   "edge": 0.7,
+   "height": 0.463,
+   "ends": true
+  },
+  {
+   "name": "hitGlanceFarLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.35,
+   "speed": 9.0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.1,
+     "end": 0.25
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.15,
+     "end": 0.425
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.30833,
+     "end": 0.43333
+    },
+    {
+     "limb": "footRight",
+     "start": 0.45833,
+     "end": 0.625
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.68333,
+     "end": 0.80833
+    },
+    {
+     "limb": "footRight",
+     "start": 0.85,
+     "end": 0.99167
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.05833,
+     "end": 1.15833
+    },
+    {
+     "limb": "footRight",
+     "start": 1.21667,
+     "end": 1.35
+    }
+   ],
+   "source": "hand-built blow against a real block, on the re-acted run, solved with hands on its face",
+   "touch": 0.15,
+   "edge": 0.57
+  },
+  {
+   "name": "hitGlanceFarLeftB",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.35,
+   "speed": 9.0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.1,
+     "end": 0.25833
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.15,
+     "end": 0.325,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.033,
+       0.017,
+       -0.051
+      ],
+      [
+       0.067,
+       0.045,
+       -0.067
+      ],
+      [
+       0.1,
+       0.051,
+       -0.069
+      ],
+      [
+       0.133,
+       0.03,
+       -0.079
+      ],
+      [
+       0.175,
+       0.026,
+       -0.06
+      ]
+     ]
+    },
+    {
+     "limb": "handRight",
+     "start": 0.165,
+     "end": 0.35,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.017,
+       -0.001,
+       -0.027
+      ],
+      [
+       0.05,
+       -0.03,
+       -0.062
+      ],
+      [
+       0.075,
+       -0.021,
+       -0.073
+      ],
+      [
+       0.117,
+       0.039,
+       -0.079
+      ],
+      [
+       0.183,
+       0.112,
+       -0.059
+      ]
+     ]
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.28333,
+     "end": 0.40833
+    },
+    {
+     "limb": "footRight",
+     "start": 0.43333,
+     "end": 0.56667
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.59167,
+     "end": 0.70833
+    },
+    {
+     "limb": "footRight",
+     "start": 0.74167,
+     "end": 0.89167
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.95,
+     "end": 1.04167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.10833,
+     "end": 1.24167
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.30833,
+     "end": 1.35
+    }
+   ],
+   "source": "hand-built blow against a real block, on the re-acted run, solved with both hands on its face",
+   "touch": 0.15,
+   "edge": 0.57
+  },
+  {
+   "name": "hitGlanceLightFarLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.35,
+   "speed": 9.0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.1,
+     "end": 0.25
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.15,
+     "end": 0.28
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.28333,
+     "end": 0.4
+    },
+    {
+     "limb": "footRight",
+     "start": 0.45833,
+     "end": 0.59167
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.65,
+     "end": 0.76667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.80833,
+     "end": 0.95
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.00833,
+     "end": 1.10833
+    },
+    {
+     "limb": "footRight",
+     "start": 1.16667,
+     "end": 1.3
+    }
+   ],
+   "source": "hand-built blow against a real block, on the re-acted run, solved with hand and forearm on its face",
+   "touch": 0.15,
+   "edge": 0.355
+  },
+  {
+   "name": "hitGlanceLightNearLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.35,
+   "speed": 9.0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.1,
+     "end": 0.25
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.15,
+     "end": 0.28
+    },
+    {
+     "limb": "footRight",
+     "start": 0.29167,
+     "end": 0.43333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.48333,
+     "end": 0.60833
+    },
+    {
+     "limb": "footRight",
+     "start": 0.66667,
+     "end": 0.80833
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.86667,
+     "end": 0.95833
+    },
+    {
+     "limb": "footRight",
+     "start": 1.025,
+     "end": 1.15833
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.23333,
+     "end": 1.33333
+    }
+   ],
+   "source": "hand-built blow against a real block, on the re-acted run, solved with hand and forearm on its face",
+   "touch": 0.15,
+   "edge": 0.355
+  },
+  {
+   "name": "hitGlanceNearLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.35,
+   "speed": 9.0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.1,
+     "end": 0.25833
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.15,
+     "end": 0.425
+    },
+    {
+     "limb": "footRight",
+     "start": 0.3,
+     "end": 0.475
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.51667,
+     "end": 0.63333
+    },
+    {
+     "limb": "footRight",
+     "start": 0.66667,
+     "end": 0.81667
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.86667,
+     "end": 0.95833
+    },
+    {
+     "limb": "footRight",
+     "start": 1.025,
+     "end": 1.15833
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.23333,
+     "end": 1.33333
+    }
+   ],
+   "source": "hand-built blow against a real block, on the re-acted run, solved with hands on its face",
+   "touch": 0.15,
+   "edge": 0.57
+  },
+  {
+   "name": "hitGlanceNearLeftB",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.35,
+   "speed": 9.0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.1,
+     "end": 0.26667
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.15,
+     "end": 0.325,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.033,
+       0.019,
+       -0.051
+      ],
+      [
+       0.067,
+       0.048,
+       -0.069
+      ],
+      [
+       0.1,
+       0.053,
+       -0.071
+      ],
+      [
+       0.142,
+       0.027,
+       -0.077
+      ],
+      [
+       0.175,
+       0.027,
+       -0.059
+      ]
+     ]
+    },
+    {
+     "limb": "handRight",
+     "start": 0.165,
+     "end": 0.35,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.017,
+       0.001,
+       -0.027
+      ],
+      [
+       0.058,
+       -0.033,
+       -0.066
+      ],
+      [
+       0.092,
+       -0.019,
+       -0.078
+      ],
+      [
+       0.158,
+       0.055,
+       -0.069
+      ],
+      [
+       0.183,
+       0.088,
+       -0.06
+      ]
+     ]
+    },
+    {
+     "limb": "footRight",
+     "start": 0.29167,
+     "end": 0.425
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.45833,
+     "end": 0.56667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.59167,
+     "end": 0.725
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.76667,
+     "end": 0.875
+    },
+    {
+     "limb": "footRight",
+     "start": 0.925,
+     "end": 1.05833
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.13333,
+     "end": 1.23333
+    },
+    {
+     "limb": "footRight",
+     "start": 1.29167,
+     "end": 1.35
+    }
+   ],
+   "source": "hand-built blow against a real block, on the re-acted run, solved with both hands on its face",
+   "touch": 0.15,
+   "edge": 0.57
+  },
+  {
+   "name": "hitSpentLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.25,
+   "speed": 3.284,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.00833,
+     "end": 0.16667
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.18333,
+     "end": 0.45833
+    },
+    {
+     "limb": "footRight",
+     "start": 0.4,
+     "end": 0.66667
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.6,
+     "end": 1.25
+    },
+    {
+     "limb": "footRight",
+     "start": 0.85,
+     "end": 1.25
+    }
+   ],
+   "source": "hand-built end after a blow against a real block, on the re-acted run",
+   "ends": true
+  },
+  {
+   "name": "hitStoppedFarLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.7,
+   "speed": 9.0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.1,
+     "end": 0.3
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.15,
+     "end": 0.52,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.075,
+       -0.028,
+       -0.092
+      ],
+      [
+       0.158,
+       -0.014,
+       -0.102
+      ],
+      [
+       0.258,
+       -0.007,
+       -0.11
+      ],
+      [
+       0.308,
+       0.0,
+       -0.097
+      ],
+      [
+       0.367,
+       0.083,
+       -0.057
+      ]
+     ]
+    },
+    {
+     "limb": "handRight",
+     "start": 0.175,
+     "end": 0.395,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.017,
+       0.01,
+       -0.029
+      ],
+      [
+       0.058,
+       0.025,
+       -0.083
+      ],
+      [
+       0.083,
+       0.029,
+       -0.093
+      ],
+      [
+       0.2,
+       0.016,
+       -0.084
+      ],
+      [
+       0.217,
+       0.025,
+       -0.084
+      ]
+     ]
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.25833,
+     "end": 0.48333
+    },
+    {
+     "limb": "footRight",
+     "start": 0.43333,
+     "end": 0.64167
+    },
+    {
+     "limb": "handRight",
+     "start": 0.485,
+     "end": 0.7,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.008,
+       0.01,
+       0.006
+      ],
+      [
+       0.125,
+       -0.005,
+       0.014
+      ],
+      [
+       0.2,
+       -0.026,
+       -0.006
+      ],
+      [
+       0.217,
+       -0.019,
+       -0.017
+      ]
+     ]
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.62,
+     "end": 0.84,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.008,
+       0.027,
+       0.003
+      ],
+      [
+       0.017,
+       0.04,
+       0.002
+      ],
+      [
+       0.142,
+       0.081,
+       -0.082
+      ],
+      [
+       0.2,
+       0.071,
+       -0.088
+      ],
+      [
+       0.225,
+       0.069,
+       -0.089
+      ]
+     ]
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.65,
+     "end": 0.83333
+    },
+    {
+     "limb": "handRight",
+     "start": 0.795,
+     "end": 0.945,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.092,
+       0.0,
+       -0.002
+      ],
+      [
+       0.108,
+       -0.036,
+       -0.008
+      ],
+      [
+       0.125,
+       -0.044,
+       -0.018
+      ],
+      [
+       0.142,
+       -0.022,
+       -0.017
+      ],
+      [
+       0.15,
+       0.01,
+       -0.017
+      ]
+     ]
+    },
+    {
+     "limb": "footRight",
+     "start": 0.80833,
+     "end": 0.99167
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.0,
+     "end": 1.15833
+    },
+    {
+     "limb": "footRight",
+     "start": 1.15,
+     "end": 1.3
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.30833,
+     "end": 1.44167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.48333,
+     "end": 1.61667
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.64167,
+     "end": 1.7
+    }
+   ],
+   "source": "hand-built stop against a real block, on the re-acted run, solved with hands and forearms on its face",
+   "touch": 0.15,
+   "along": 0.31,
+   "edge": 1.035
+  },
+  {
+   "name": "hitStoppedNearLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.7,
+   "speed": 9.0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.1,
+     "end": 0.3
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.15,
+     "end": 0.52,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.042,
+       0.007,
+       -0.046
+      ],
+      [
+       0.092,
+       0.012,
+       -0.086
+      ],
+      [
+       0.25,
+       -0.014,
+       -0.108
+      ],
+      [
+       0.308,
+       -0.006,
+       -0.089
+      ],
+      [
+       0.367,
+       0.076,
+       -0.054
+      ]
+     ]
+    },
+    {
+     "limb": "handRight",
+     "start": 0.175,
+     "end": 0.395,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.025,
+       0.01,
+       -0.044
+      ],
+      [
+       0.058,
+       0.016,
+       -0.085
+      ],
+      [
+       0.092,
+       0.02,
+       -0.094
+      ],
+      [
+       0.208,
+       0.0,
+       -0.079
+      ],
+      [
+       0.217,
+       0.005,
+       -0.077
+      ]
+     ]
+    },
+    {
+     "limb": "footRight",
+     "start": 0.26667,
+     "end": 0.5
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.44167,
+     "end": 0.64167
+    },
+    {
+     "limb": "handRight",
+     "start": 0.485,
+     "end": 0.7,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.008,
+       0.011,
+       0.005
+      ],
+      [
+       0.067,
+       0.012,
+       0.009
+      ],
+      [
+       0.142,
+       -0.006,
+       0.012
+      ],
+      [
+       0.208,
+       -0.022,
+       -0.02
+      ],
+      [
+       0.217,
+       -0.014,
+       -0.027
+      ]
+     ]
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.62,
+     "end": 0.84,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.008,
+       0.026,
+       0.004
+      ],
+      [
+       0.017,
+       0.037,
+       0.003
+      ],
+      [
+       0.142,
+       0.07,
+       -0.073
+      ],
+      [
+       0.217,
+       0.068,
+       -0.078
+      ],
+      [
+       0.225,
+       0.075,
+       -0.079
+      ]
+     ]
+    },
+    {
+     "limb": "footRight",
+     "start": 0.65,
+     "end": 0.83333
+    },
+    {
+     "limb": "handRight",
+     "start": 0.795,
+     "end": 0.945,
+     "way": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.058,
+       0.003,
+       0.015
+      ],
+      [
+       0.083,
+       -0.039,
+       0.013
+      ],
+      [
+       0.125,
+       -0.054,
+       -0.01
+      ],
+      [
+       0.142,
+       -0.038,
+       -0.01
+      ],
+      [
+       0.15,
+       -0.014,
+       -0.008
+      ]
+     ]
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.80833,
+     "end": 0.99167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.0,
+     "end": 1.15833
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.15,
+     "end": 1.29167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.30833,
+     "end": 1.45
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.475,
+     "end": 1.575
+    },
+    {
+     "limb": "footRight",
+     "start": 1.625,
+     "end": 1.7
+    }
+   ],
+   "source": "hand-built stop against a real block, on the re-acted run, solved with hands and forearms on its face",
+   "touch": 0.15,
+   "along": 0.31,
+   "edge": 1.035
+  },
+  {
+   "name": "hitTripHighLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.1,
+   "speed": 9.57,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.0,
+     "end": 0.08333
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.238,
+     "end": 0.288
+    },
+    {
+     "limb": "handRight",
+     "start": 0.268,
+     "end": 0.305
+    },
+    {
+     "limb": "handRight",
+     "start": 0.468,
+     "end": 0.655
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.48,
+     "end": 0.715
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.86667,
+     "end": 1.01667
+    },
+    {
+     "limb": "footRight",
+     "start": 1.04167,
+     "end": 1.1
+    }
+   ],
+   "source": "hand-built fall across a real stone, on the re-acted run, solved with hands on its top and hands and knee on the ground beyond",
+   "touch": 0.15,
+   "edge": 0.75,
+   "height": 0.66
+  },
+  {
+   "name": "hitTripLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 1.1,
+   "speed": 9.57,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.0,
+     "end": 0.08333
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.238,
+     "end": 0.288
+    },
+    {
+     "limb": "handRight",
+     "start": 0.268,
+     "end": 0.305
+    },
+    {
+     "limb": "handRight",
+     "start": 0.468,
+     "end": 0.655
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.48,
+     "end": 0.715
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.86667,
+     "end": 1.01667
+    },
+    {
+     "limb": "footRight",
+     "start": 1.04167,
+     "end": 1.1
+    }
+   ],
+   "source": "hand-built fall over a real low stone, on the re-acted run, solved with hands on its top and hands and knee on the ground beyond",
+   "touch": 0.15,
+   "edge": 0.75,
+   "height": 0.463
+  },
+  {
+   "name": "idle",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "idle",
+   "loop": true,
+   "duration": 24.0,
+   "speed": 0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0,
+     "end": 24.0
+    },
+    {
+     "limb": "footRight",
+     "start": 0,
+     "end": 24.0
+    }
+   ],
+   "source": "hand-built, solved with both feet nailed down"
+  },
+  {
+   "name": "idleReady",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "idle",
+   "loop": true,
+   "duration": 5.6,
+   "speed": 0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0,
+     "end": 5.6
+    },
+    {
+     "limb": "footRight",
+     "start": 0,
+     "end": 5.6
+    }
+   ],
+   "source": "hand-built stance for the title, solved with both feet nailed down, the right one on its ball"
+  },
+  {
+   "name": "jumpLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "jumpRise",
+   "loop": false,
+   "duration": 0.96667,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.11667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.825,
+     "end": 0.95
+    }
+   ],
+   "source": "hand-built key poses on the re-acted run, solved as one real flight (3.5 m/s up, 9.81 m/s2) with real take-off and landing forces"
+  },
+  {
+   "name": "jumpRight",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "jumpRise",
+   "loop": false,
+   "duration": 0.96667,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.0,
+     "end": 0.11667
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.825,
+     "end": 0.95
+    }
+   ],
+   "source": "hand-built key poses on the re-acted run, solved as one real flight (3.5 m/s up, 9.81 m/s2) with real take-off and landing forces"
+  },
+  {
+   "name": "landHardLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "landHard",
+   "loop": false,
+   "duration": 0.775,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.15
+    },
+    {
+     "limb": "footRight",
+     "start": 0.25833,
+     "end": 0.375
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.51667,
+     "end": 0.63333
+    },
+    {
+     "limb": "footRight",
+     "start": 0.775,
+     "end": 0.775
+    }
+   ],
+   "source": "hand-built key poses on the re-acted run, solved as one real flight (3.5 m/s up, 9.81 m/s2) with real take-off and landing forces"
+  },
+  {
+   "name": "landHardRight",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "landHard",
+   "loop": false,
+   "duration": 0.775,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.0,
+     "end": 0.15
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.25833,
+     "end": 0.375
+    },
+    {
+     "limb": "footRight",
+     "start": 0.51667,
+     "end": 0.63333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.775,
+     "end": 0.775
+    }
+   ],
+   "source": "hand-built key poses on the re-acted run, solved as one real flight (3.5 m/s up, 9.81 m/s2) with real take-off and landing forces"
+  },
+  {
+   "name": "landSoftLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "landSoft",
+   "loop": false,
+   "duration": 0.775,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.125
+    },
+    {
+     "limb": "footRight",
+     "start": 0.23333,
+     "end": 0.35
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.50833,
+     "end": 0.625
+    },
+    {
+     "limb": "footRight",
+     "start": 0.775,
+     "end": 0.775
+    }
+   ],
+   "source": "hand-built key poses on the re-acted run, solved as one real flight (3.5 m/s up, 9.81 m/s2) with real take-off and landing forces"
+  },
+  {
+   "name": "landSoftRight",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "landSoft",
+   "loop": false,
+   "duration": 0.775,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.0,
+     "end": 0.125
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.23333,
+     "end": 0.35
+    },
+    {
+     "limb": "footRight",
+     "start": 0.50833,
+     "end": 0.625
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.775,
+     "end": 0.775
+    }
+   ],
+   "source": "hand-built key poses on the re-acted run, solved as one real flight (3.5 m/s up, 9.81 m/s2) with real take-off and landing forces"
+  },
+  {
+   "name": "slide",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "slide",
+   "loop": true,
+   "duration": 0.9,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "handRight",
+     "start": 0.0,
+     "end": 0.9
+    }
+   ],
+   "source": "hand-built key poses, entry and exit from run85_a, cleaned by the solver against the ground"
+  },
+  {
+   "name": "slideInLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "slideIn",
+   "loop": false,
+   "duration": 0.375,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.09167
+    },
+    {
+     "limb": "handRight",
+     "start": 0.35833,
+     "end": 0.375
+    }
+   ],
+   "source": "hand-built key poses, entry and exit from run85_a, cleaned by the solver against the ground"
+  },
+  {
+   "name": "slideInRight",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "slideIn",
+   "loop": false,
+   "duration": 0.375,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.0,
+     "end": 0.09167
+    },
+    {
+     "limb": "handRight",
+     "start": 0.35833,
+     "end": 0.375
+    }
+   ],
+   "source": "hand-built key poses, entry and exit from run85_a, cleaned by the solver against the ground"
+  },
+  {
+   "name": "slideOut",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "slideOut",
+   "loop": false,
+   "duration": 0.6,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "handRight",
+     "start": 0.0,
+     "end": 0.09167
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.10833,
+     "end": 0.21667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.3,
+     "end": 0.41667
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.56667,
+     "end": 0.6
+    }
+   ],
+   "source": "hand-built key poses, entry and exit from run85_a, cleaned by the solver against the ground"
+  },
+  {
+   "name": "start",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "start",
+   "loop": false,
+   "duration": 1.41667,
+   "speed": 7.0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.0,
+     "end": 0.23333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0,
+     "end": 0.03333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.25,
+     "end": 0.44167
+    },
+    {
+     "limb": "footRight",
+     "start": 0.475,
+     "end": 0.625
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.69167,
+     "end": 0.825
+    },
+    {
+     "limb": "footRight",
+     "start": 0.91667,
+     "end": 1.04167
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.15,
+     "end": 1.28333
+    },
+    {
+     "limb": "footRight",
+     "start": 1.40833,
+     "end": 1.41667
+    }
+   ],
+   "source": "hand-built drive phase on the re-acted run, solved with real accelerating force from standing to 7 m/s"
+  },
+  {
+   "name": "startReady",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "start",
+   "loop": false,
+   "duration": 1.39167,
+   "speed": 7.0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.375
+    },
+    {
+     "limb": "footRight",
+     "start": 0,
+     "end": 0.15833
+    },
+    {
+     "limb": "footRight",
+     "start": 0.40833,
+     "end": 0.56667
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.64167,
+     "end": 0.775
+    },
+    {
+     "limb": "footRight",
+     "start": 0.875,
+     "end": 1.0
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.11667,
+     "end": 1.25
+    },
+    {
+     "limb": "footRight",
+     "start": 1.38333,
+     "end": 1.39167
+    }
+   ],
+   "source": "hand-built way out of the stance on the title, solved with real accelerating force from standing to 7 m/s"
+  },
+  {
+   "name": "stumble",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 0.98333,
+   "speed": 5.27,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.11667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.225,
+     "end": 0.375
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.45,
+     "end": 0.6
+    },
+    {
+     "limb": "footRight",
+     "start": 0.69167,
+     "end": 0.83333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.95,
+     "end": 0.98333
+    }
+   ],
+   "source": "hand-built trip on the re-acted run, solved with real braking and catching forces"
+  },
+  {
+   "name": "stumbleKnee",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 0.99167,
+   "speed": 5.27,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.11667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.21667,
+     "end": 0.33333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.425,
+     "end": 0.61667
+    },
+    {
+     "limb": "handRight",
+     "start": 0.455,
+     "end": 0.53
+    },
+    {
+     "limb": "footRight",
+     "start": 0.70833,
+     "end": 0.86667
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.95833,
+     "end": 0.99167
+    }
+   ],
+   "source": "hand-built fall onto one knee and one hand on the re-acted run, solved with real braking and catching forces"
+  },
+  {
+   "name": "stumbleSide",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "stumble",
+   "loop": false,
+   "duration": 0.99167,
+   "speed": 5.27,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.03333
+    },
+    {
+     "limb": "footRight",
+     "start": 0.21667,
+     "end": 0.36667
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.45833,
+     "end": 0.61667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.71667,
+     "end": 0.85
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.95833,
+     "end": 0.99167
+    }
+   ],
+   "source": "hand-built slip to the side on the re-acted run, solved with real braking and catching forces"
+  },
+  {
+   "name": "takenLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "caught",
+   "loop": false,
+   "duration": 2.0,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [],
+   "source": "simulated: rigid parts with her masses in a current, muscles that let go one after the other"
+  },
+  {
+   "name": "takenUnder",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "caught",
+   "loop": false,
+   "duration": 2.0,
+   "speed": 8.5,
+   "strideLength": 0,
+   "contacts": [],
+   "source": "simulated: rigid parts with her masses in a current, muscles that let go one after the other"
+  },
+  {
+   "name": "tense",
+   "locomotion": "run",
+   "loop": false,
+   "duration": 1.0,
+   "speed": 0,
+   "strideLength": 0,
+   "contacts": [],
+   "source": "hand-set pose, a layer: every rotation is a change in the axes of the parent bone, see build_tense.py",
+   "file": "runner/motion/moves.glb"
+  },
+  {
+   "name": "turnLeft",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "turnLeft",
+   "loop": false,
+   "duration": 1.36667,
+   "speed": 5.772,
+   "strideLength": 2.6295,
+   "contacts": [
+    {
+     "limb": "footRight",
+     "start": 0.0,
+     "end": 0.13333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.225,
+     "end": 0.35
+    },
+    {
+     "limb": "footRight",
+     "start": 0.45,
+     "end": 0.575
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.66667,
+     "end": 0.79167
+    },
+    {
+     "limb": "footRight",
+     "start": 0.89167,
+     "end": 1.01667
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.11667,
+     "end": 1.24167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.36667,
+     "end": 1.36667
+    }
+   ],
+   "source": "hand-built turn on the re-acted run (Miyashiro 2019 leg angles, CMU trunk and arm phases), solved for ground, gravity and cornering force on the real corner curve"
+  },
+  {
+   "name": "turnRight",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "turnRight",
+   "loop": false,
+   "duration": 1.35833,
+   "speed": 5.772,
+   "strideLength": 2.6134,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.13333
+    },
+    {
+     "limb": "footRight",
+     "start": 0.225,
+     "end": 0.35
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.44167,
+     "end": 0.56667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.66667,
+     "end": 0.79167
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.88333,
+     "end": 1.00833
+    },
+    {
+     "limb": "footRight",
+     "start": 1.11667,
+     "end": 1.24167
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.35833,
+     "end": 1.35833
+    }
+   ],
+   "source": "hand-built turn on the re-acted run (Miyashiro 2019 leg angles, CMU trunk and arm phases), solved for ground, gravity and cornering force on the real corner curve"
+  },
+  {
+   "name": "wall",
+   "file": "runner/motion/moves.glb",
+   "locomotion": "caught",
+   "loop": false,
+   "duration": 2.4,
+   "speed": 0,
+   "strideLength": 0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0,
+     "end": 0.4
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.72,
+     "end": 1.12
+    },
+    {
+     "limb": "footRight",
+     "start": 0.2,
+     "end": 0.3
+    },
+    {
+     "limb": "footRight",
+     "start": 0.53,
+     "end": 2.4
+    },
+    {
+     "limb": "handLeft",
+     "start": 0,
+     "end": 0.34
+    },
+    {
+     "limb": "handRight",
+     "start": 0,
+     "end": 0.28
+    },
+    {
+     "limb": "handLeft",
+     "start": 0.72,
+     "end": 1.08
+    },
+    {
+     "limb": "handRight",
+     "start": 0.72,
+     "end": 1.1
+    }
+   ],
+   "source": "hand-built plan, run through a body model with her masses, then the feet nailed"
+  },
+  {
+   "name": "run70_a",
+   "file": "runner/motion/runs.glb",
+   "locomotion": "run",
+   "loop": true,
+   "duration": 3.59167,
+   "speed": 7.0,
+   "strideLength": 4.1903,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.15
+    },
+    {
+     "limb": "footRight",
+     "start": 0.3,
+     "end": 0.43333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.6,
+     "end": 0.75
+    },
+    {
+     "limb": "footRight",
+     "start": 0.90833,
+     "end": 1.05
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.2,
+     "end": 1.34167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.5,
+     "end": 1.64167
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.8,
+     "end": 1.94167
+    },
+    {
+     "limb": "footRight",
+     "start": 2.09167,
+     "end": 2.225
+    },
+    {
+     "limb": "footLeft",
+     "start": 2.39167,
+     "end": 2.53333
+    },
+    {
+     "limb": "footRight",
+     "start": 2.7,
+     "end": 2.84167
+    },
+    {
+     "limb": "footLeft",
+     "start": 3.0,
+     "end": 3.14167
+    },
+    {
+     "limb": "footRight",
+     "start": 3.3,
+     "end": 3.44167
+    }
+   ],
+   "source": "legs re-acted from Miyashiro 2019 sprint angles; stride-to-stride and left-right differences from 100STYLE Rushed_FR and Neutral_FR; trunk and arm phases from CMU 127_07 127_08 102_05; solved for ground and gravity"
+  },
+  {
+   "name": "run70_b",
+   "file": "runner/motion/runs.glb",
+   "locomotion": "run",
+   "loop": true,
+   "duration": 2.99167,
+   "speed": 7.0,
+   "strideLength": 4.1883,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.14167
+    },
+    {
+     "limb": "footRight",
+     "start": 0.3,
+     "end": 0.44167
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.59167,
+     "end": 0.73333
+    },
+    {
+     "limb": "footRight",
+     "start": 0.89167,
+     "end": 1.03333
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.2,
+     "end": 1.34167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.5,
+     "end": 1.64167
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.79167,
+     "end": 1.94167
+    },
+    {
+     "limb": "footRight",
+     "start": 2.1,
+     "end": 2.25
+    },
+    {
+     "limb": "footLeft",
+     "start": 2.4,
+     "end": 2.53333
+    },
+    {
+     "limb": "footRight",
+     "start": 2.69167,
+     "end": 2.83333
+    }
+   ],
+   "source": "legs re-acted from Miyashiro 2019 sprint angles; stride-to-stride and left-right differences from 100STYLE Rushed_FR and Neutral_FR; trunk and arm phases from CMU 127_07 127_08 102_05; solved for ground and gravity"
+  },
+  {
+   "name": "run85_a",
+   "file": "runner/motion/runs.glb",
+   "locomotion": "run",
+   "loop": true,
+   "duration": 3.20833,
+   "speed": 8.5,
+   "strideLength": 4.5451,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.11667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.26667,
+     "end": 0.39167
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.53333,
+     "end": 0.65
+    },
+    {
+     "limb": "footRight",
+     "start": 0.80833,
+     "end": 0.925
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.075,
+     "end": 1.19167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.33333,
+     "end": 1.44167
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.6,
+     "end": 1.71667
+    },
+    {
+     "limb": "footRight",
+     "start": 1.875,
+     "end": 2.0
+    },
+    {
+     "limb": "footLeft",
+     "start": 2.14167,
+     "end": 2.25
+    },
+    {
+     "limb": "footRight",
+     "start": 2.40833,
+     "end": 2.525
+    },
+    {
+     "limb": "footLeft",
+     "start": 2.66667,
+     "end": 2.78333
+    },
+    {
+     "limb": "footRight",
+     "start": 2.94167,
+     "end": 3.05833
+    }
+   ],
+   "source": "legs re-acted from Miyashiro 2019 sprint angles; stride-to-stride and left-right differences from 100STYLE Rushed_FR and Neutral_FR; trunk and arm phases from CMU 127_07 127_08 102_05; solved for ground and gravity"
+  },
+  {
+   "name": "run85_b",
+   "file": "runner/motion/runs.glb",
+   "locomotion": "run",
+   "loop": true,
+   "duration": 2.675,
+   "speed": 8.5,
+   "strideLength": 4.5475,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.11667
+    },
+    {
+     "limb": "footRight",
+     "start": 0.26667,
+     "end": 0.38333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.54167,
+     "end": 0.65833
+    },
+    {
+     "limb": "footRight",
+     "start": 0.80833,
+     "end": 0.925
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.06667,
+     "end": 1.175
+    },
+    {
+     "limb": "footRight",
+     "start": 1.34167,
+     "end": 1.45833
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.60833,
+     "end": 1.725
+    },
+    {
+     "limb": "footRight",
+     "start": 1.875,
+     "end": 1.99167
+    },
+    {
+     "limb": "footLeft",
+     "start": 2.14167,
+     "end": 2.26667
+    },
+    {
+     "limb": "footRight",
+     "start": 2.4,
+     "end": 2.525
+    }
+   ],
+   "source": "legs re-acted from Miyashiro 2019 sprint angles; stride-to-stride and left-right differences from 100STYLE Rushed_FR and Neutral_FR; trunk and arm phases from CMU 127_07 127_08 102_05; solved for ground and gravity"
+  },
+  {
+   "name": "sprint100_a",
+   "file": "runner/motion/runs.glb",
+   "locomotion": "sprint",
+   "loop": true,
+   "duration": 3.0,
+   "speed": 10.0,
+   "strideLength": 5.0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.10833
+    },
+    {
+     "limb": "footRight",
+     "start": 0.25,
+     "end": 0.34167
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.5,
+     "end": 0.6
+    },
+    {
+     "limb": "footRight",
+     "start": 0.74167,
+     "end": 0.84167
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.99167,
+     "end": 1.09167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.25,
+     "end": 1.34167
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.5,
+     "end": 1.6
+    },
+    {
+     "limb": "footRight",
+     "start": 1.75,
+     "end": 1.85
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.99167,
+     "end": 2.09167
+    },
+    {
+     "limb": "footRight",
+     "start": 2.24167,
+     "end": 2.34167
+    },
+    {
+     "limb": "footLeft",
+     "start": 2.49167,
+     "end": 2.6
+    },
+    {
+     "limb": "footRight",
+     "start": 2.74167,
+     "end": 2.84167
+    }
+   ],
+   "source": "legs re-acted from Miyashiro 2019 sprint angles; stride-to-stride and left-right differences from 100STYLE Rushed_FR and Neutral_FR; trunk and arm phases from CMU 127_07 127_08 102_05; solved for ground and gravity"
+  },
+  {
+   "name": "sprint100_b",
+   "file": "runner/motion/runs.glb",
+   "locomotion": "sprint",
+   "loop": true,
+   "duration": 2.5,
+   "speed": 10.0,
+   "strideLength": 5.0,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.1
+    },
+    {
+     "limb": "footRight",
+     "start": 0.25,
+     "end": 0.35
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.49167,
+     "end": 0.6
+    },
+    {
+     "limb": "footRight",
+     "start": 0.75,
+     "end": 0.85
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.0,
+     "end": 1.1
+    },
+    {
+     "limb": "footRight",
+     "start": 1.25,
+     "end": 1.35
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.5,
+     "end": 1.59167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.74167,
+     "end": 1.85
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.99167,
+     "end": 2.09167
+    },
+    {
+     "limb": "footRight",
+     "start": 2.24167,
+     "end": 2.34167
+    }
+   ],
+   "source": "legs re-acted from Miyashiro 2019 sprint angles; stride-to-stride and left-right differences from 100STYLE Rushed_FR and Neutral_FR; trunk and arm phases from CMU 127_07 127_08 102_05; solved for ground and gravity"
+  },
+  {
+   "name": "sprint110_a",
+   "file": "runner/motion/runs.glb",
+   "locomotion": "sprint",
+   "loop": true,
+   "duration": 2.88333,
+   "speed": 11.0,
+   "strideLength": 5.2861,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.09167
+    },
+    {
+     "limb": "footRight",
+     "start": 0.24167,
+     "end": 0.33333
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.48333,
+     "end": 0.575
+    },
+    {
+     "limb": "footRight",
+     "start": 0.71667,
+     "end": 0.80833
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.95833,
+     "end": 1.05
+    },
+    {
+     "limb": "footRight",
+     "start": 1.20833,
+     "end": 1.30833
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.45,
+     "end": 1.54167
+    },
+    {
+     "limb": "footRight",
+     "start": 1.69167,
+     "end": 1.78333
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.925,
+     "end": 2.01667
+    },
+    {
+     "limb": "footRight",
+     "start": 2.16667,
+     "end": 2.25833
+    },
+    {
+     "limb": "footLeft",
+     "start": 2.40833,
+     "end": 2.50833
+    },
+    {
+     "limb": "footRight",
+     "start": 2.64167,
+     "end": 2.73333
+    }
+   ],
+   "source": "legs re-acted from Miyashiro 2019 sprint angles; stride-to-stride and left-right differences from 100STYLE Rushed_FR and Neutral_FR; trunk and arm phases from CMU 127_07 127_08 102_05; solved for ground and gravity"
+  },
+  {
+   "name": "sprint110_b",
+   "file": "runner/motion/runs.glb",
+   "locomotion": "sprint",
+   "loop": true,
+   "duration": 2.4,
+   "speed": 11.0,
+   "strideLength": 5.28,
+   "contacts": [
+    {
+     "limb": "footLeft",
+     "start": 0.0,
+     "end": 0.09167
+    },
+    {
+     "limb": "footRight",
+     "start": 0.24167,
+     "end": 0.34167
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.475,
+     "end": 0.575
+    },
+    {
+     "limb": "footRight",
+     "start": 0.71667,
+     "end": 0.80833
+    },
+    {
+     "limb": "footLeft",
+     "start": 0.96667,
+     "end": 1.05833
+    },
+    {
+     "limb": "footRight",
+     "start": 1.20833,
+     "end": 1.3
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.44167,
+     "end": 1.53333
+    },
+    {
+     "limb": "footRight",
+     "start": 1.68333,
+     "end": 1.775
+    },
+    {
+     "limb": "footLeft",
+     "start": 1.925,
+     "end": 2.01667
+    },
+    {
+     "limb": "footRight",
+     "start": 2.15833,
+     "end": 2.25
+    }
+   ],
+   "source": "legs re-acted from Miyashiro 2019 sprint angles; stride-to-stride and left-right differences from 100STYLE Rushed_FR and Neutral_FR; trunk and arm phases from CMU 127_07 127_08 102_05; solved for ground and gravity"
+  }
+ ]
+}
